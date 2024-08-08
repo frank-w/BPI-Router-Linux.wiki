@@ -1,6 +1,6 @@
 Welcome to the BPI-Router-Linux wiki!
 
-Hardware compatibility
+# Hardware compatibility
 
 | type            | vendor-code | board | kernel / branch | state | driver / comments / needed patches |
 |-----------------| ----------- | ----- | --------------  | ----  | ---------------------------------- |
