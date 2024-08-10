@@ -2,9 +2,10 @@ Welcome to the BPI-Router-Linux wiki!
 
 # Hardware compatibility
 
-| type            | vendor-code | board | kernel / branch | state | driver / comments / needed patches | link |
+| type            | product / vendor-code | board | kernel / branch | state | driver / comments / needed patches | link |
 |-----------------| ----------- | ----- | --------------  | ----  | ---------------------------------- | ---- |
 | NVME            |             |       | --------------  | :white_check_mark: / :x: / :warning: |                 | ---- |
+| NVME | ADATA & XPG Legend 740 |  BPI-R4  | 6.9-main   | :white_check_mark: / :x: / :warning: | pins taped precautiously, ADATA Technology Co., Ltd. ADATA XPG GAMMIXS1 1L Media (rev 01)| [Amazon DE](https://www.amazon.de/gp/product/B09J1RY9ZJ) |
 | SATA | JMB-585 | | `6.8_dango2` `6.9_main` | :white_check_mark: |m.2 to 5xSATA `CONFIG_SATA_AHCI=m` `lspci: 0002:01:00.0 SATA controller: JMicron Technology Corp. JMB58x AHCI SATA controller` `dd performance: (10 GB, 9.8 GiB) copied, 25.292 s, 415 MB/s`| ---- |
 | SATA | ASM1064 | | `6.9_main` |:white_check_mark: | miniPCIeX to 4xSATA `CONFIG_SATA_AHCI=m` `lspci: 0001:01:00.0 SATA controller: ASMedia Technology Inc. ASM1064 Serial ATA Controller (rev 02)` `dd performance: (10 GB, 9.8 GiB) copied, 25.6138 s, 409 MB/s from 1pcs WDS240G2G0A-00JH30` | ---- |
 |-----------------| ----------- | ----- | --------------  | ----  | ---------------------------------- | ---- |
