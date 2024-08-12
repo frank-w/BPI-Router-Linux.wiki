@@ -13,8 +13,9 @@ Welcome to the BPI-Router-Linux wiki!
 | Wifi-card       |             |       | --------------  |       |                                    | ---- |
 |WIFI | QCNFA 765 | BPI-R4 |`6.8_dango2` `6.9_main` | :white_check_mark: | `ieee80211ac=1` `CONFIG_ATH11K=m` | ---- |
 |-----------------| ----------- | ----- | --------------  | ----  | ---------------------------------- | ---- |
+| SFP             | 88E1111 (1Gbps) | any | --- | :white_check_mark: | Basically all modules with the 88E1111 will work nicely with phy exposed, thus having more control over the copper connection |  |
 | SFP             | OEM : SFP-2.5G-T | BPI-R3 | 6.10+ | :warning: | works without exposing phy, but exposing phy needs patch adding fixup and patch for 2G5 mode | [aliExpress](https://de.aliexpress.com/item/1005005052062636.html) |
-| SFP H!Fibre 1G  | OEM : GLC-SX-MMD | BPI-R3 | 6.6+ | :white_check_mark: check_mark: | no quirk needed | [Amazon DE](https://www.amazon.de/gp/product/B073VM49BK) |
+| SFP H!Fibre 1G  | OEM : GLC-SX-MMD | BPI-R3 | 6.6+ | :white_check_mark: | no quirk needed | [Amazon DE](https://www.amazon.de/gp/product/B073VM49BK) |
 | SFP+ H!Fibre 10G  | CISCO-FINISAR : FTLX8571D3BCL-C2 | BPI-R4 | 6.9-main | :white_check_mark: | requires basic BPI-R4 patches of course | [Amazon DE](https://www.amazon.de/gp/product/B0753BHLQY) |
 | SFP+| SM XICOM XC-SFP+-SR | BPI-R4 | `6.8_dango2` `6.9_main` | :white_check_mark: | performance will be tested soon | ---- |
 | SFP+| SM SinoVoip 10G-BX20 | BPI-R4 | `6.8_dango2` `6.9_main` | :white_check_mark: | performance will be tested soon | ---- |
