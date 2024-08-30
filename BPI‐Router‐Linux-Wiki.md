@@ -17,6 +17,7 @@ Welcome to the BPI-Router-Linux wiki!
 | SFP             | OEM : SFP-2.5G-T | BPI-R3 | 6.10+ | :warning: | works without exposing phy, but exposing phy needs patch adding fixup and patch for 2G5 mode | [aliExpress](https://de.aliexpress.com/item/1005005052062636.html) |
 | SFP H!Fibre 1G  | OEM : GLC-SX-MMD | BPI-R3 | 6.6+ | :white_check_mark: | no quirk needed | [Amazon DE](https://www.amazon.de/gp/product/B073VM49BK) |
 | SFP+ H!Fibre 10G  | CISCO-FINISAR : FTLX8571D3BCL-C2 | BPI-R4 | 6.9-main | :white_check_mark: | requires basic BPI-R4 patches of course | [Amazon DE](https://www.amazon.de/gp/product/B0753BHLQY) |
+| SFP+ RJ45 Module| ASF-10G2-T | BPI-R4 | 6.6 | ✅ | able to use 2 with nightly official OpenWRT builds, no additional setup required, 100M/1G/2.5G/5G/10G supported | [Amazon UK](https://www.amazon.co.uk/dp/B09NY8F4B8) |
 | SFP+| SM XICOM XC-SFP+-SR | BPI-R4 | `6.8_dango2` `6.9_main` | :white_check_mark: | performance will be tested soon | ---- |
 | SFP+| SM SinoVoip 10G-BX20 | BPI-R4 | `6.8_dango2` `6.9_main` | :white_check_mark: | performance will be tested soon | ---- |
 | SFP+| MM Go-Fibereasy 10G SFP+ AOC | BPI-R4 | `6.8_dango2` `6.9_main` |:white_check_mark: | performance will be tested soon | ---- |
