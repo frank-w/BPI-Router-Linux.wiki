@@ -11,6 +11,8 @@ Welcome to the BPI-Router-Linux wiki!
 | NVME            |  WD-SN740  | R3/R3m | --------------  | :warning: | needs patch adding NVME_QUIRK_DELAY_BEFORE_CHK_RDY | ---- |
 | SATA | JMB-585 | | `6.8_dango2` `6.9_main` | :white_check_mark: |m.2 to 5xSATA `CONFIG_SATA_AHCI=m` `lspci: 0002:01:00.0 SATA controller: JMicron Technology Corp. JMB58x AHCI SATA controller` `dd performance: (10 GB, 9.8 GiB) copied, 25.292 s, 415 MB/s`| ---- |
 | SATA | ASM1064 | | `6.9_main` |:white_check_mark: | miniPCIeX to 4xSATA `CONFIG_SATA_AHCI=m` `lspci: 0001:01:00.0 SATA controller: ASMedia Technology Inc. ASM1064 Serial ATA Controller (rev 02)` `dd performance: (10 GB, 9.8 GiB) copied, 25.6138 s, 409 MB/s from 1pcs WDS240G2G0A-00JH30` | ---- |
+| SATA | ASM1166 | BPI-R3 | 24.10.0 | :x: | miniPCIeX to 5xSATA `CONFIG_SATA_AHCI=m`, Incompatible PCIe lines, check header | https://www.aliexpress.com/item/1005006160789183.html?spm=a2g0o.order_list.order_list_main.15.531a1802r4Aiuy |
+| SATA | ASM1166 | BPI-R3 | 24.10.0 | :white_check_mark: | miniPCIeX to 6xSATA `CONFIG_SATA_AHCI=m`, No performance test available yet | https://www.aliexpress.com/item/1005006501052620.html?spm=a2g0o.order_list.order_list_main.5.690d1802SOsYWf |
 |-----------------| ----------- | ----- | --------------  | ----  | ---------------------------------- | ---- |
 | Wifi-card       |             |       | --------------  |       |                                    | ---- |
 |WIFI | QCNFA 765 | BPI-R4 |`6.8_dango2` `6.9_main` | :white_check_mark: | `ieee80211ac=1` `CONFIG_ATH11K=m` | ---- |
