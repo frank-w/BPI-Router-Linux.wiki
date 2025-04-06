@@ -28,3 +28,9 @@ Welcome to the BPI-Router-Linux wiki!
 | SFP+| SM SinoVoip 10G-BX20 | BPI-R4 | `6.8_dango2` `6.9_main` | :white_check_mark: | performance will be tested soon | ---- |
 | SFP+| MM Go-Fibereasy 10G SFP+ AOC | BPI-R4 | `6.8_dango2` `6.9_main` |:white_check_mark: | performance will be tested soon | ---- |
 | SFP | Fibershow 1gbit copper | BPI R4 | OpenWRT snapshot (6.6.8X) | ✅ | 1gbit works, no temperature show in ethtool | ordered from https://www.aliexpress.com/item/1005007128485925.html |
+| SFP | Optfocus 1gbit copper | BPI R4 | OpenWRT snapshot (6.6.8X) | ✅ | 1gbit works, no temperature show in ethtool | ordered from https://www.aliexpress.com/item/1005007031904753.html |
+| SFP+ | Pacetech 10gbit 30m copper | BPI R4 | OpenWRT snapshot (6.6.8X) | ✅ | 10gbit works, 2.5gbit behaves strangely, 1gbit works, ethtool reports temperature, runs hoz | ordered from https://www.aliexpress.com/item/1005007128485925.html |
+| SFP+ | ZYOPM 10gbit 80m copper | BPI R4 | OpenWRT snapshot (6.6.8X) | ✅ | **only** 10gbit works, ethtool reports temperature, runs cooler, thought to use broadcom phy | ordered from https://www.aliexpress.com/item/1005006875162404.html |
+| SFP+ | FS 10gbit single mode 10km, generic eeprom | BPI R4 | OpenWRT 2.4.10  | ✅ | works at 10gbit | ordered from https://www.fs.com/de/products/74681.html |
+| SFP+ | OptFocus 10gbit | BPI R4 | OpenWRT 2.4.10  | ✅ | works at 10gbit | ordered from https://www.aliexpress.com/item/1005006373736990.html |
+
