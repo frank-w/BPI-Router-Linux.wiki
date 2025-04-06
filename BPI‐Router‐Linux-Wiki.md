@@ -30,7 +30,7 @@ Welcome to the BPI-Router-Linux wiki!
 | SFP | Fibershow 1gbit copper | BPI R4 | OpenWRT snapshot (6.6.8X) | ✅ | 1gbit works, no temperature show in ethtool | ordered from https://www.aliexpress.com/item/1005007128485925.html |
 | SFP | Optfocus 1gbit copper | BPI R4 | OpenWRT snapshot (6.6.8X) | ✅ | 1gbit works, no temperature show in ethtool | ordered from https://www.aliexpress.com/item/1005007031904753.html |
 | SFP+ | Pacetech 10gbit 30m copper | BPI R4 | OpenWRT snapshot (6.6.8X) | ✅ | 10gbit works, 2.5gbit behaves strangely (link is established, one direction pushes 2.5gbit, other ~1gbit), 1gbit works, ethtool reports temperature, runs hot (probably aquantia phy) | ordered from https://www.aliexpress.com/item/1005007128485925.html |
-| SFP+ | ZYOPM 10gbit 80m copper | BPI R4 | OpenWRT snapshot (6.6.8X) | ✅ | **only** 10gbit works, ethtool reports temperature, runs cooler, thought to use broadcom phy | ordered from https://www.aliexpress.com/item/1005006875162404.html |
+| SFP+ | ZYOPM 10gbit 80m copper | BPI R4 | OpenWRT snapshot (6.6.8X) | ✅ | **only** 10gbit works, ethtool reports temperature, runs cooler than the regular 30m SFPs, thought to use a Broadcom phy | ordered from https://www.aliexpress.com/item/1005006875162404.html |
 | SFP+ | FS 10GBASE-BX BiDi 1270nm-TX/1330nm-RX 10km, generic eeprom | BPI R4 | OpenWRT 2.4.10  | ✅ | works at 10gbit | ordered from https://www.fs.com/de/products/74681.html |
 | SFP+ | OptFocus 10gbit DAC | BPI R4 | OpenWRT 2.4.10  | ✅ | works at 10gbit | ordered from https://www.aliexpress.com/item/1005006373736990.html |
 
