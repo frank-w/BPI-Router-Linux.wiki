@@ -27,3 +27,4 @@ Welcome to the BPI-Router-Linux wiki!
 | SFP+| SM XICOM XC-SFP+-SR | BPI-R4 | `6.8_dango2` `6.9_main` | :white_check_mark: | performance will be tested soon | ---- |
 | SFP+| SM SinoVoip 10G-BX20 | BPI-R4 | `6.8_dango2` `6.9_main` | :white_check_mark: | performance will be tested soon | ---- |
 | SFP+| MM Go-Fibereasy 10G SFP+ AOC | BPI-R4 | `6.8_dango2` `6.9_main` |:white_check_mark: | performance will be tested soon | ---- |
+| SFP | Fibershow 1gbit copper | BPI R4 | OpenWRT snapshot (6.6.8X) | ✅ | 1gbit works, no temperature show in ethtool | ordered from https://www.aliexpress.com/item/1005007128485925.html |
