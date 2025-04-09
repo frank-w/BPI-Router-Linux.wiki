@@ -33,6 +33,6 @@ Welcome to the BPI-Router-Linux wiki!
 | SFP+ | ZYOPM 10gbit 80m copper | BPI R4 | OpenWRT snapshot (6.6.8X) | ✅ | **only** 10gbit works, ethtool reports temperature, runs cooler than the regular 30m SFPs, thought to use a Broadcom phy - I believe I got Cisco eeprom | ordered from https://www.aliexpress.com/item/1005006875162404.html |
 | SFP+ | FS 10GBASE-BX BiDi 1270nm-TX/1330nm-RX 10km, generic eeprom | BPI R4 | OpenWRT 2.4.10  | ✅ | works at 10gbit | ordered from https://www.fs.com/de/products/74681.html |
 | SFP+ | OptFocus 10gbit DAC | BPI R4 | OpenWRT 2.4.10  | ✅ | works at 10gbit | ordered from https://www.aliexpress.com/item/1005006373736990.html |
-| SFP+ | Lianguo 2.5 gbit Copper| BPI R4 | OpenWRT snapshot (6.6.85) | ✅ | works at 1gbit, unable to test 2.5gbit right now it does NOT work on my RTL9303 switch with OpenWRT snapshot | https://www.aliexpress.com/item/1005005636648648.html?spm=a2g0o.order_list.order_list_main.16.52be1802I2urmK |
+| SFP+ | Lianguo 2.5 gbit Copper| BPI R4 | OpenWRT snapshot (6.6.85) | ✅ | works at 1gbit, unable to test 2.5gbit right now it does NOT work on my RTL9303 switch with OpenWRT snapshot |https://www.aliexpress.com/item/1005005636648648.html |
 
 
