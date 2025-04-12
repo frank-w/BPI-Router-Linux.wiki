@@ -35,6 +35,6 @@ Welcome to the BPI-Router-Linux wiki!
 | SFP+ | ZYOPM 10gbit 80m copper | BPI R4 | OpenWRT snapshot (6.6.8X) | ✅ | **only** 10gbit works, ethtool reports temperature, runs cooler than the regular 30m SFPs, thought to use a Broadcom phy - I believe I got Cisco eeprom | ordered from https://www.aliexpress.com/item/1005006875162404.html |
 | SFP+ | FS 10GBASE-BX BiDi 1270nm-TX/1330nm-RX 10km, generic eeprom | BPI R4 | OpenWRT 24.10.0| ✅ | works at 10gbit | ordered from https://www.fs.com/de/products/74681.html |
 | SFP+ | OptFocus 10gbit DAC | BPI R4 | OpenWRT 24.10.0  | ✅ | works at 10gbit | ordered from https://www.aliexpress.com/item/1005006373736990.html |
-| SFP+ | Lianguo 2.5 gbit Copper| BPI R4 | OpenWRT snapshot (6.6.85) | ✅ | works at 1gbit, unable to test 2.5gbit right now it does NOT work on my RTL9303 switch with OpenWRT snapshot |https://www.aliexpress.com/item/1005005636648648.html |
+| SFP+ | Lianguo 2.5 gbit Copper| BPI R4 | OpenWRT snapshot (6.6.85) | ✅ | works at 1gbit and 2.5gbit |https://www.aliexpress.com/item/1005005636648648.html |
 | SFP+| MikroTik S+RJ10 | BPI-R4 | OpenWRT snapshot (6.6.8X) | :x: | Won't power on due to MOD-DEF(0) not pulled to ground by default | ---- |
 | SFP+| XINCHIP XC-SFP10G-DACO.5M | BPI-R4 | OpenWRT snapshot (6.6.8X) | :white_check_mark: | works at 10 Gbps | ---- |
