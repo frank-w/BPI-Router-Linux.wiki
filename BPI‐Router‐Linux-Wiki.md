@@ -39,3 +39,5 @@ Welcome to the BPI-Router-Linux wiki!
 | SFP+| MikroTik S+RJ10 | BPI-R4 | OpenWRT snapshot (6.6.8X) | :x: | Won't power on due to MOD-DEF(0) not pulled to ground by default | ---- |
 | SFP+| XINCHIP XC-SFP10G-DACO.5M | BPI-R4 | OpenWRT snapshot (6.6.8X) | :white_check_mark: | works at 10 Gbps | ---- |
 | SFP+| FINISAR FTLX8571D3BCL-HC / HP MY28D3Z79V | BPI-R4 | Ubuntu @ 6.13.0 | ✅ |   works at 10 Gbps, has HP sticker over FINISAR | ---- |
+| SFP+| Intel AFBR-709DMZ-IN3 | BPI-R4 | Ubuntu @ 6.13.0 | ✅ |   link tested, 9.42 Gbps @ 10 Gbps | ---- |
+| SFP+| Intel FTLX8574D3BCV-IT| BPI-R4 | Ubuntu @ 6.13.0 | ✅ |   link tested, 9.42 Gbps @ 10 Gbps | ---- |
