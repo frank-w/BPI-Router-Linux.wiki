@@ -41,5 +41,6 @@ Welcome to the BPI-Router-Linux wiki!
 | SFP+| FINISAR FTLX8571D3BCL-HC / HP MY28D3Z79V | BPI-R4 | Ubuntu @ 6.13.0 | ✅ |   works at 10 Gbps, has HP sticker over FINISAR | ---- |
 | SFP+| Intel AFBR-709DMZ-IN3 | BPI-R4 | Ubuntu @ 6.13.0 | ✅ |   link tested, 9.42 Gbps @ 10 Gbps | ---- |
 | SFP+| Intel FTLX8574D3BCV-IT| BPI-R4 | Ubuntu @ 6.13.0 | ✅ |   link tested, 9.42 Gbps @ 10 Gbps | ---- |
-| SFP+| OEM SFP-10G-T [Aquantia AQR113C] RJ45 | BPI-R4 | Ubuntu @ 6.13.0 |   | unable to negotiate with Intel X540 link higher than 1G  | ---- |
+| SFP+| OEM SFP-10G-T [Aquantia AQR113C] RJ45 | BPI-R4 | Ubuntu @ 6.13.0 | ⚠️ | unable to negotiate with Intel X540 link higher than 1G  | ---- |
 | SFP+| FINISAR FCBG110SD1C03-1R AOC | BPI-R4 | Ubuntu @ 6.13.0 | ✅ | linktested 9.4 Gbps @ 10 Gbps | ---- |
+| SFP+| FC! Brocade , HP (multiple modules) 8G FC| BPI-R4 | Ubuntu @ 6.13.0 | ⚠️ | link gets up , but no ip traffic can go through  | ---- |
