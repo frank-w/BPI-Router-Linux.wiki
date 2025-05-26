@@ -46,5 +46,5 @@ Welcome to the BPI-Router-Linux wiki!
 | SFP+| FC! Brocade , HP (multiple modules) 8G FC| BPI-R4 | Ubuntu @ 6.13.0 | ✅ | after module type changed to 10Gb, link gets up , 9.41Gbs @ 10Gbs  | ---- |
 | SFP+| QSFP-H40G-CU1M, QSFP -> 4 SFP+ DAC | BPI-R4 | Ubuntu @ 6.13.0 | ✅ | link tested 9.41 Gbps @ 10 Gbps, via Mellanox SX6036 | ---- |
 | SFP+| BlueOptics SFP-10G-DAC-0.5M-ZY-BL | BPI-R4 | OpenWRT @ 24.10.1 | ✅ | works at 10 Gbps | ordered from: https://www.jacob.de/produkte/zyxel-sfp-10g-dac-0-5m-kompatibles-sfp-10g-dac-0-5m-zy-bl-artnr-7578931.html|
-| SFP+| Lianguo 10G Single-Mode Dual Fiber Module LG-13-192-20 | BPI-R4 | OpenWRT @ 24.10.1 | ✅ | works at 10 Gbps | ordered from: https://www.aliexpress.com/item/1005006832669984.html?spm=a2g0o.order_list.order_list_main.4.10131802n3mGi6|
+| SFP+| Lianguo 10G Single-Mode Dual Fiber Module LG-13-192-20 | BPI-R4 | OpenWRT @ 24.10.1 | ✅ | works at 10 Gbps | ordered from: https://www.aliexpress.com/item/1005006832669984.html|
 
