@@ -6,6 +6,7 @@ Welcome to the BPI-Router-Linux wiki!
 |-----------------| ----------- | ----- | --------------  | ----  | ---------------------------------- | ---- |
 | NVME            |             |       | --------------  | :white_check_mark: / :x: / :warning: |                 | ---- |
 | NVME | ADATA & XPG Legend 740 |  BPI-R4  | 6.9-main   | :white_check_mark: | pins taped precautiously, ADATA Technology Co., Ltd. ADATA XPG GAMMIXS1 1L Media (rev 01)| [Amazon DE](https://www.amazon.de/gp/product/B09J1RY9ZJ) |
+| NVME | Kioxia 256GB 04HX2W |  BPI-R4  | 6.6.93   | :white_check_mark: | pins NOT taped, using 2230 to 2280 adapter [Amazon US](https://www.amazon.com/dp/B084VLMQWC) | [Amazon US](https://www.amazon.com/dp/B0DZ7PJBMX) |
 | NVME |  Intel SSD 760p 2TB   |  BPI-R4  | OpenWRT snapshot (6.6.8X)  | :warning: | works, but don't tighten the screw all the way, otherwise the SSD will warp due to chips on both sides | ---- |
 | NVME |  KINGSTON NVS3 2TB     |  BPI-R4  | --------------  | :x: | Not Detected, PCIe link down, current LTSSM state: polling.compliance | ---- |
 | NVME |  Samsung 950 Pro 512GB   |  BPI-R4  | --------------  | :white_check_mark: | Working | ---- |
