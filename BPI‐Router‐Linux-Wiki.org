@@ -51,4 +51,6 @@ Welcome to the BPI-Router-Linux wiki!
 | SFP+| BlueOptics SFP-10G-DAC-0.5M-ZY-BL | BPI-R4 | OpenWRT @ 24.10.1 | ✅ | works at 10 Gbps | ordered from: https://www.jacob.de/produkte/zyxel-sfp-10g-dac-0-5m-kompatibles-sfp-10g-dac-0-5m-zy-bl-artnr-7578931.html|
 | SFP+| Lianguo 10G Single-Mode Dual Fiber Module LG-13-192-20 | BPI-R4 | OpenWRT @ 24.10.1 | ✅ | works at 10 Gbps | ordered from: https://www.aliexpress.com/item/1005006832669984.html|
 | SFP+| Lianguo 10G DAC | BPI-R4 | OpenWRT (6.6) | ✅ | works at 10 Gbps | ---- |
+| SFP+| QSFPTEK QT-SFP-10G-T rev 1 | BPI-R4 | OpenWRT @ Kernel 6.12.74 | ✅ | works at 1/10 Gbps | ---- |
+| SFP+| OEM SFP-H10GB-CU1M rev R | BPI-R4 | OpenWRT @ Kernel 6.12.74 | ✅ | works at 10 Gbps | ---- |
 
