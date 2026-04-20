@@ -25,6 +25,9 @@ Welcome to the BPI-Router-Linux wiki!
 |-----------------| ----------- | ----- | --------------  | ----  | ---------------------------------- | ---- |
 | Wifi-card       |             |       | --------------  |       |                                    | ---- |
 |WIFI | QCNFA 765 | BPI-R4 |`6.8_dango2` `6.9_main` | :white_check_mark: | `ieee80211ac=1` `CONFIG_ATH11K=m` | ---- |
+|WIFI | Wallys DR7915 (MT7915+MT7975) | BPI-R4 | 24.10.0 | :white_check_mark: | `kmod-mt7915e` required | https://aliexpress.com/item/1005008462818749.html |
+|WIFI | MT7925 | BPI-R4 |24.10.0 | :warning: | `kmod-mt7925e` required, use max tx power by region and can't be changed by user (affected all MT792X) | https://aliexpress.com/item/1005010444825342.html |
+|WIFI | AR5BXB112 (AR9380) | BPI-R4 | 24.10.0 | :x: | not detected in Openwrt with `lspci` | - |
 |-----------------| ----------- | ----- | --------------  | ----  | ---------------------------------- | ---- |
 | SFP             | 88E1111 (1Gbps) | any | --- | :white_check_mark: | Basically all modules with the 88E1111 will work nicely with phy exposed, thus having more control over the copper connection |  |
 | SFP             | OEM : SFP-2.5G-T | BPI-R3 | 6.10+ | :warning: | works without exposing phy, but exposing phy needs patch adding fixup and patch for 2G5 mode | [aliExpress](https://de.aliexpress.com/item/1005005052062636.html) |
