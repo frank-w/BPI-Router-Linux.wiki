@@ -5,6 +5,7 @@ Welcome to the BPI-Router-Linux wiki!
 | type            | product / vendor-code | board | kernel / branch | state | driver / comments / needed patches | link |
 |-----------------| ----------- | ----- | --------------  | ----  | ---------------------------------- | ---- |
 | NVME            |             |       | --------------  | :white_check_mark: / :x: / :warning: |                 | ---- |
+| NVME | Crucial 1TB P3 Plus - 2280 |  BPI-R4 Pro v1.1 | OpenWrt 25.12.5 (r33051-f5dae5ece4) | :white_check_mark: | pins NOT taped, drivers need to be installed: =apk add kmod-nvme= ([[https://forum.banana-pi.org/t/crucial-1tb-nvme-not-recognized-on-bpi-r4-v1-1-with-8gb-ram/27715/8?u=jonf3n][more details]]) The device is PCIe 4x4, but only works at PCIe 3x1 speed due to hardware limitations. Write: 764 MB/s, Read: 813 MB/s | https://www.amazon.com/-/en/dp/B0BYWB6237 |
 | NVME | ADATA & XPG Legend 740 |  BPI-R4  | 6.9-main   | :white_check_mark: | pins taped precautiously, ADATA Technology Co., Ltd. ADATA XPG GAMMIXS1 1L Media (rev 01)| [Amazon DE](https://www.amazon.de/gp/product/B09J1RY9ZJ) |
 | NVME | Kioxia 256GB 04HX2W |  BPI-R4  | 6.6.93   | :white_check_mark: | pins NOT taped, using 2230 to 2280 adapter [Amazon US](https://www.amazon.com/dp/B084VLMQWC) | [Amazon US](https://www.amazon.com/dp/B0DZ7PJBMX) |
 | NVME |  Intel SSD 760p 2TB   |  BPI-R4  | OpenWRT snapshot (6.6.8X)  | :warning: | works, but don't tighten the screw all the way, otherwise the SSD will warp due to chips on both sides | ---- |
